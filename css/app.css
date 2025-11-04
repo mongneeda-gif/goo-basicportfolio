@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Sigmar+One&display=swap');
+
+.sigmar-one-regular-doong {
+  font-family: "Sigmar One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/* font 설정,, Global color , 사이즈 등등 설정 */
+:root {
+  --background-color: #ffffff;
+  --default-color: #444444;
+  --heading-color: #555555;
+  --accent-color: #3fbbc0;
+}
+.timeline {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+/* 가운데 수직선 */
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 1px;
+  background-color: #dee2e6;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  z-index: -1;
+}
+.timeline-item {
+  padding: 20px 30px;
+  position: relative;
+  background-color: inherit;
+  width: 50%;
+  opacity: 1;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+}
+.timeline-item-content {
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  
+}
+.timeline-item:nth-child(odd) {
+  left: 0;
+}
+
+.timeline-item:nth-child(even) {
+  left: 50%;
+}
+.timeline-item:nth-child(odd)::before {
+  content:"";
+  position: absolute;
+  top: 50%;
+  right: -8px;
+  width: 16px;
+  height: 16px;
+  background-color: white;
+  border: 4px solid #ff9f55;
+  border-radius: 50%;
+  z-index: 3;
+}
+.timeline-item:nth-child(even)::before {
+  content:"";
+  position: absolute;
+   top: 50%;
+  left: -8px;
+  width: 16px;
+  height: 16px;
+  background-color: white;
+  border: 4px solid #ff9f55;
+  border-radius: 50%;
+  z-index: 1;
+}
+.progress {
+  height: 30px;
+}
+  /*
+  ease: s-q-s
+  ease-in: no-q
+  ease-out:no-s
+  ease-in-out: s-no-s-> ease와 모양이 같은데 기울기 변화 속도는 다르다
+  */
+
+.img-fluid{
+  width: 100%;
+}
+.container-fluid {
+    margin: 0;
+    padding: 0;
+}
+
+/* portfoli */
+.portfolio-item {
+  cursor: pointer;
+  margin-bottom: 1.8rem
+}
+/* tabs section */
+.tabs {
+  overflow: hidden;
+}
+.tabs .nav-tabs{
+  border: 0;
+}
+#tabs .nav-link {
+  border: 0;
+  padding: 12px 5px 12px 0;
+  transition: 0.3s;
+  color: var(--default-color);
+  border-radius: 0;
+  border-right: 2px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  font-weight: 600;
+  font-size: 15px;
+}
+#tabs .nav-link:hover {
+  color: var(--accent-color);
+}
+#tabs .nav-link.active {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+  background-color: var(--background-color);
+}
+#tabs .details h3{
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+#tabs .details p{
+  color : color-mix(in srgb, var(--default-color), transparent 20%);
+}
+#tabs .details p:last-child {
+  margin-bottom: 0;
+}
+@media (max-width:990px) {
+  #tabs .nav-link {
+    border: 0;
+    padding: 15px;
+  }
+  #tabs .nav-link.active{
+    color: var(--background-color);
+    background-color: var(--accent-color);
+  }
+  #tabs .details h3{
+    margin-top: 20px;
+  }
+}
+/* tabs end */
+.modal-dialog {
+  max-width: 58%;
+  margin: auto;
+}
+
+.footer-a {
+    text-decoration: none;
+}
